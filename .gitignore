@@ -1,0 +1,24 @@
+# ---- 个人数据，绝不入库 / Personal data — never commit ----
+# 采样数据库（含访问过的域名、流量明细、订阅余量）
+traffic.db
+traffic.db-wal
+traffic.db-shm
+
+# 旧版采样数据（迁移用，含个人记录）
+legacy/*.jsonl
+legacy/*.csv
+*.csv
+*.jsonl
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
